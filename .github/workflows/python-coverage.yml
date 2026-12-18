@@ -7,7 +7,7 @@ on:
       - main
       
 permissions:
-  pull-request: write
+  pull-requests: write
 
 jobs:
   python-coverage:
